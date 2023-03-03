@@ -1,5 +1,11 @@
 Welcome to the BugSplat-macOS wiki!
 
-This page is interesting... https://developer.apple.com/documentation/xcode/examining-the-fields-in-a-crash-report
+Interesting pages:
 
-And another https://developer.apple.com/documentation/apple-silicon/building-a-universal-macos-binary
+https://developer.apple.com/documentation/xcode/examining-the-fields-in-a-crash-report
+
+https://developer.apple.com/documentation/apple-silicon/building-a-universal-macos-binary
+
+https://gist.github.com/bmatcuk/c55a0dd4f8775a3a2c5a
+
+https://imnotyourson.com/symbolicate-crash-report-with-dsym/
