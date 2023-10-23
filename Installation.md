@@ -19,14 +19,22 @@ end
 Then, run the following command:
 
 ```bash
-$ pod install
+pod install
 ```
 
-The pod install command creates an xcworkspace file next to your application's xcodeproj file. Open the xcworkspace file in lieu of the xcodeproj file to ensure BugsplatMac.framework is included in your build.
+The pod install command creates an xcworkspace file next to your application's xcodeproj file. Open the xcworkspace file instead of the xcodeproj file to ensure BugsplatMac.framework is included in your build.
+
+You can update BugSplat by running:
+
+```bash
+pod update
+```
+
+If you run into an error regarding [rsync](https://github.com/CocoaPods/CocoaPods/issues/12073), you can fix this error by setting `User Script Sandboxing` to `No` under Build Settings.
 
 ## Installation with Carthage
 
-[Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
+[Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager that builds your dependencies and provides binary frameworks.
 
 You can install Carthage with [Homebrew](http://brew.sh/) using the following command:
 
